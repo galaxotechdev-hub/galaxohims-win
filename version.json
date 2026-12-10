@@ -1,5 +1,5 @@
 {
-  "min_required_version": "1.0.1",
-  "latest_version": "1.0.5",
-  "update_url": "https://tuluglobal-hue.github.io/tulubook-updates/"
+  "latest_version": "1.0.1",
+  "min_required_version": "1.0.0",
+  "update_url": "https://github.com/galaxotechdev-hub/galaxohims-win/releases/latest/download/GalaxoHIMS_Setup.exe"
 }
