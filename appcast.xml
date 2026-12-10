@@ -3,11 +3,11 @@
     <channel>
         <title>GalaxoHIMS Updates</title>
         <item>
-            <title>Version 1.0.1</title>
-            <sparkle:releaseNotesLink>https://galaxotechdev-hub.github.io/galaxohims-win/</sparkle:releaseNotesLink>
-            <pubDate>Thu, 10 Dec 2026 19:00:00 +0530</pubDate>
-            <enclosure url="https://github.com/galaxotechdev-hub/galaxohims-win/releases/download/v1.0.1/GalaxoHIMS_Setup.exe"
-                       sparkle:version="1.0.1"
+            <title>Version 1.0.0</title>
+            <sparkle:releaseNotesLink>https://github.com/galaxotechdev-hub/galaxohims-win/releases/tag/v1.0.0</sparkle:releaseNotesLink>
+            <pubDate>Thu, 10 Dec 2026 19:30:00 +0530</pubDate>
+            <enclosure url="https://github.com/galaxotechdev-hub/galaxohims-win/releases/download/v1.0.0/GalaxoHIMS_Setup.exe"
+                       sparkle:version="1.0.0"
                        sparkle:os="windows"
                        length="0"
                        type="application/octet-stream" />
